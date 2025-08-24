@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <iframe src="https://youtube.com" name="Toi la Ngoc" width="1000px" height="800px"></iframe> -->
+    <h2>Câu 1: Tạo form Đăng ký tài khoản</h2>
+    <div><b>Yêu cầu</b>: Tạo form <b>Đăng ký tài khoản</b> như bên dưới.</div>
+    <br />
+    <form action="https://www.w3schools.com/action_page.php">
+      <label for="fullname">Họ tên:</label>
+      <br />
+      <input
+        type="text"
+        placeholder="Ví dụ: levana"
+        id="fullname"
+        name="fullname"
+      /><br />
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        placeholder="Ví dụ: levana@gmail.com"
+        id="email"
+        name="email"
+      /><br />
+      <label for="password">Mật khẩu</label><br />
+      <input type="password" name="password" id="password" /><br />
+      <br />
+      <input type="submit" value="Đăng ký" />
+      <br />
+    </form>
+    <form action="https://www.w3schools.com/action_page.php">
+      <h2>Câu 2: Tạo form Đăng ký chi tiết</h2>
+      <div><b>Yêu cầu</b>: Tạo form <b>Đăng ký chi tiết</b> như bên dưới.</div>
+      <br />
+      <label for="fullname1">Họ tên</label><br />
+      <input type="text" name="fullname1" id="fullname1" /><br />
+      <label for="email1">Email</label><br />
+      <input type="email" name="email1" id="email1" /><br />
+      <label for="password1">Mật khẩu</label><br />
+      <input type="password" name="password1" id="password1" /><br />
+      <label for="retrypass">Xác nhận mật khẩu</label><br />
+      <input type="password" id="retrypass" name="retrypass" /><br />
+      <div>Giới tính:</div>
+      <input type="radio" name="gender" id="male" value="male" />
+      <label for="male">Nam</label><br />
+      <input type="radio" name="gender" id="female" value="female"/>
+      <label for="female">Nữ</label><br />
+      <input type="radio" name="gender" id="others" value="others"/>
+      <label for="others">Khác</label>
+      <div>Quốc gia:</div>
+      <select name="national" id="national">
+        <option value="vietNam">Việt Nam</option>
+        <option value="america">Mỹ</option></select
+      ><br />
+      <br />
+      <button value="submit">Đăng ký</button>
+      <br />
+    </form>
+    <form action="https://www.w3schools.com/action_page.php">
+      <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+      <div><b>Yêu cầu</b>: Tạo form <b>Đánh giá sản phẩm</b> như bên dưới.</div>
+      <br />
+      <label for="productname">Tên sản phẩm:</label><br />
+      <input type="text" id="productname" name="productname" /><br />
+      <div>Đánh giá:</div>
+      <input type="radio" name="evaluate" id="evaluate1" value="5 stars"/>
+      <label for="evaluate1">5 sao</label><br />
+      <input type="radio" name="evaluate" id="evaluate2" value="4 stars"/>
+      <label for="evaluate2">4 sao</label><br />
+      <input type="radio" name="evaluate" id="evaluate3" value="3 stars"/>
+      <label for="evaluate3">3 sao</label><br />
+      <input type="radio" name="evaluate" id="evaluate4" value="2 stars"/>
+      <label for="evaluate4">2 sao</label><br />
+      <input type="radio" name="evaluate" id="evaluate5" value="1 star"/>
+      <label for="evaluate5">1 sao</label><br />
+      <label for="comment">Bình luận</label><br />
+      <textarea id="comment" name="comment" rows="4"></textarea><br />
+      <br />
+      <button value="submit">Gửi đánh giá</button>
+      <br />
+    </form>
+    <form action="https://www.w3schools.com/action_page.php">
+      <h2>Câu 4: Tạo form Liên hệ</h2>
+      <div><b>Yêu cầu</b>: Tạo form <b>Liên hệ</b> như bên dưới.</div>
+      <br />
+      <label for="fullname3">Họ và tên</label><br />
+      <input type="text" name="fullname3" id="fullname3" /><br />
+      <label for="email3">Email</label><br />
+      <input type="text" name="email3" id="email3" /><br />
+      <label for="contentMessage">Nội dung tin nhắn</label><br />
+      <textarea name="contentMessage" id="contentMessage" rows="4"></textarea
+      ><br />
+      <br />
+      <button value="submit">Gửi tin nhắn</button>
+    </form>
+    <form action="https://www.w3schools.com/action_page.php">
+      <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+      <div>
+        <b>Yêu cầu</b>: Tạo form <b>Đánh giá khách sạn</b> như bên dưới.
+      </div>
+      <br />
+      <label for="fullname2">Họ và tên</label><br />
+      <input type="text" name="fullname2" id="fullname2" /><br />
+      <label for="email2">Email</label><br />
+      <input type="text" name="email2" id="email2" /><br />
+      <label for="dateIn">Ngày nhận phòng</label><br />
+      <input type="date" name="dateIn" id="dateIn" /><br />
+      <label for="dateOut">Ngày trả phòng</label><br />
+      <input type="date" name="dateOut" id="dateOut" /><br />
+      <div>Loại phòng</div>
+      <select name="roomType" id="roomType">
+        <option value="normal">Phòng thường</option>
+        <option value="special">Phòng đặc biệt</option>
+      </select>
+      <br />
+      <label for="request">Yêu cầu đặc biệt</label> <br />
+      <textarea name="request" id="request" rows="4"></textarea><br />
+      <br />
+      <button value="submit">Đặt phòng</button>
+      <br />
+    </form>
+    <form action="https://www.w3schools.com/action_page.php">
+      <h2>Câu 6: Tạo form Tìm kiếm</h2>
+      <div><b>Yêu cầu</b>: Tạo form <b>Tìm kiếm</b> như bên dưới.</div>
+      <br />
+      <input
+        type="search"
+        name="search"
+        id="search"
+        placeholder="Nhập tìm kiếm"
+      />
+      <button value="submit">Tìm kiếm</button>
+    </form>
+  </body>
+</html>
